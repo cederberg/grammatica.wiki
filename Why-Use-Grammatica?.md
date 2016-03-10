@@ -1,5 +1,3 @@
-## Why use Grammatica?
-
 The basic functionality provided by this software, is also available in several other software packages. This document intends to explain the rationale for using Grammatica in comparison to other popular parser generators.
 
 
